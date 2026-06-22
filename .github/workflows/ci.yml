@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       # Pin to the same toolchain that rust-toolchain.toml declares
       # (1.95.0). Using `@stable` here would silently drift CI ahead of
@@ -178,7 +178,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: cargo-deny
         uses: EmbarkStudios/cargo-deny-action@v2
         with:
